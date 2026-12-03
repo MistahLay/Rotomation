@@ -1,0 +1,13 @@
+{
+  "itemGroup.rotomation": "Example Mod Tab",
+  "block.rotomation.example_block": "Example Block",
+  "item.rotomation.example_item": "Example Item",
+
+  "rotomation.configuration.title": "Rotomation Configs",
+  "rotomation.configuration.section.rotomation.common.toml": "Rotomation Configs",
+  "rotomation.configuration.section.rotomation.common.toml.title": "Rotomation Configs",
+  "rotomation.configuration.items": "Item List",
+  "rotomation.configuration.logDirtBlock": "Log Dirt Block",
+  "rotomation.configuration.magicNumberIntroduction": "Magic Number Text",
+  "rotomation.configuration.magicNumber": "Magic Number"
+}
