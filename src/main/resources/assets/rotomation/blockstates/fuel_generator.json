@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "rotomation:block/fuel_generator" },
+    "facing=east":  { "model": "rotomation:block/fuel_generator", "y": 90 },
+    "facing=south": { "model": "rotomation:block/fuel_generator", "y": 180 },
+    "facing=west":  { "model": "rotomation:block/fuel_generator", "y": 270 }
+  }
+}

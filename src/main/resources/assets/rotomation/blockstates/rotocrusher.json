@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "rotomation:block/rotocrusher" },
+    "facing=east":  { "model": "rotomation:block/rotocrusher", "y": 90 },
+    "facing=south": { "model": "rotomation:block/rotocrusher", "y": 180 },
+    "facing=west":  { "model": "rotomation:block/rotocrusher", "y": 270 }
+  }
+}

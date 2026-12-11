@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ldlib2-ui xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/Low-Drag-MC/LDLib2/refs/heads/1.21/ldlib2-ui.xsd">
+    <stylesheet location="ldlib2:lss/mc.lss"/>
+    <style>
+        .half-button {
+            width: 50%
+        }
+        .__progress-bar_bar-container__ {
+            background: sprite(rotomation:textures/gui/battery_empty.png);
+            padding-all: 2
+        }
+        .__progress-bar_bar__ {
+            background: sprite(rotomation:textures/gui/battery_full.png);
+        }
+        #rotocrusher_inventory {
+            display:flex;
+            flex-direction:row
+        }
+        #item_inventory {
+            display:grid;
+            grid-template-columns: 20px 20px 20px 20px;
+            grid-template-rows: 20px 20px 20px 20px;
+            margin-left:20
+        }
+        #item_inventory item-slot {
+            background: sprite(rotomation:textures/gui/slot_disabled.png)
+        }
+    </style>
+    <root class="panel_bg" style="width: fit; height: 200;">
+        <label style="horizontal-align: CENTER;">
+            Rotocrusher
+        </label>
+        <element id="rotocrusher_inventory">
+            <element id="item_inventory">
+                <item-slot />
+                <item-slot />
+                <item-slot />
+                <item-slot />
+                <item-slot />
+                <item-slot />
+                <item-slot />
+                <item-slot />
+                <item-slot />
+                <item-slot />
+                <item-slot />
+                <item-slot />
+                <item-slot />
+                <item-slot />
+                <item-slot />
+                <item-slot />
+            </element>
+            <element style="flex:1"/>
+            <progress-bar id="energy" min-value="0" max-value="1" value="1" text=""
+                          style="width: 16; height: 64; fill-direction: DOWN_TO_UP; interpolate:true; margin-right:2"/>
+        </element>
+        <element id="player_inventory" style="padding: 4;">
+            <label style="margin-bottom:2">Inventory</label>
+            <inventory-slots />
+        </element>
+    </root>
+</ldlib2-ui>
