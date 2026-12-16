@@ -2,17 +2,17 @@ package com.lay.rotomation.blocks.entities.helper;
 
 import com.lay.rotomation.blocks.entities.helper.capabilities.EnergyCapable;
 import com.lay.rotomation.blocks.entities.helper.energy.MutableEnergyStorage;
+import com.lay.rotomation.items.UpgradeChipItem;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
-import net.minecraft.nbt.IntTag;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 import org.jetbrains.annotations.Nullable;
 
-import java.util.Objects;
+import java.util.List;
 
 public abstract class MachineBlockEntity extends BlockEntity implements SidedTickable, EnergyCapable {
 
@@ -39,5 +39,7 @@ public abstract class MachineBlockEntity extends BlockEntity implements SidedTic
     public @Nullable MutableEnergyStorage getEnergyStorage(Direction direction) {
         return energyStorage;
     }
+
+    abstract public List<UpgradeChipItem> getSupportedUpgrades();
 
 }

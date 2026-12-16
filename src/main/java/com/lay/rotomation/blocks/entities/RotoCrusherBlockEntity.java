@@ -3,30 +3,20 @@ package com.lay.rotomation.blocks.entities;
 import com.lay.rotomation.blocks.entities.helper.MachineBlockEntity;
 import com.lay.rotomation.blocks.entities.helper.capabilities.ItemHandlerCapable;
 import com.lay.rotomation.blocks.entities.helper.energy.MutableEnergyStorage;
+import com.lay.rotomation.items.UpgradeChipItem;
 import com.lay.rotomation.registries.RotomationBlockEntities;
-import com.lowdragmc.lowdraglib2.gui.factory.BlockUIMenuType;
-import com.lowdragmc.lowdraglib2.gui.texture.SpriteTexture;
-import com.lowdragmc.lowdraglib2.gui.ui.ModularUI;
-import com.lowdragmc.lowdraglib2.gui.ui.UI;
-import com.lowdragmc.lowdraglib2.gui.ui.UIElement;
-import com.lowdragmc.lowdraglib2.gui.ui.elements.Button;
-import com.lowdragmc.lowdraglib2.gui.ui.elements.Label;
-import com.lowdragmc.lowdraglib2.gui.ui.styletemplate.Sprites;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.NonNullList;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.neoforge.items.IItemHandler;
 import net.neoforged.neoforge.items.ItemStackHandler;
 
-import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -69,6 +59,11 @@ public class RotoCrusherBlockEntity extends MachineBlockEntity implements ItemHa
     protected void saveAdditional(CompoundTag tag, HolderLookup.Provider registries) {
         inventory.serializeNBT(registries);
         super.saveAdditional(tag, registries);
+    }
+
+    @Override
+    public List<UpgradeChipItem> getSupportedUpgrades() {
+        return List.of();
     }
 
     @Override
