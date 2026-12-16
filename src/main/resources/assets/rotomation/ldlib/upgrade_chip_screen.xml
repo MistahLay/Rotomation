@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Put at: src/main/resources/assets/rotomation/ui/block_blast.xml -->
+<ldlib2-ui xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/Low-Drag-MC/LDLib2/refs/heads/1.21/ldlib2-ui.xsd">
+    <stylesheet location="ldlib2:lss/mc.lss"/>
+
+    <style>
+        // one horizontal row of cells / swatches
+        .row {
+        flex-direction: row;
+        }
+
+        // a board cell: 16x16 chip slot texture (no quotes around the path)
+        .cell {
+        width: 16;
+        height: 16;
+        background: sprite(rotomation:textures/gui/cricuit/chip_slot.png);
+        }
+
+        // one block in the palette (the draggable thing)
+        .palette_item {
+        padding-all: 4;
+        background: #3a3a3a;
+        }
+
+        // one square inside a palette block
+        .swatch {
+        width: 12;
+        height: 12;
+        }
+
+        #grid {
+        width: 256;
+        height: 256;
+        }
+    </style>
+
+    <root class="panel_bg" style="padding-all: 7; gap-all: 8; flex-direction: row;">
+        <!-- left: the 16x16 board; Java fills #grid with cells -->
+        <element id="board_column" style="gap-all: 4;">
+            <label> upgrade circuit </label>
+            <element id="grid"/>
+        </element>
+
+        <!-- right: the 4 draggable blocks; Java fills #palette -->
+        <element id="side_column" style="gap-all: 8;">
+            <label> Drag a block </label>
+            <element id="palette" style="gap-all: 6;"/>
+            <label> Boosts </label>
+            <element id="boosts" style="gap-all: 2;"/>
+            <button id="clear" text="Clear board" />
+            <label id="status" />
+        </element>
+    </root>
+</ldlib2-ui>
